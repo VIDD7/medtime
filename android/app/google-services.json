@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1008592508941",
+    "project_id": "medtime-d1dee",
+    "storage_bucket": "medtime-d1dee.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1008592508941:android:2c0c9e4cb2d8e0e0cd1d44",
+        "android_client_info": {
+          "package_name": "com.vidd.medtime"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWOMRF3xdGj3WmYjqSb2YBavUl1caKwzk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
